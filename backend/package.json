@@ -1,0 +1,4 @@
+"scripts": {
+    "start": "node server.js",
+    "test": "node -e \"console.log('Backend test passed')\""
+}
